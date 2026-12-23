@@ -47,7 +47,7 @@
 	},
 	"scripts": {
 		"lint": "eslint .",
-		"package": "npm run build && vsce package",
+		"package": "bun run build && bunx --bun --package @vscode/vsce@4.1.1 vsce package --no-dependencies",
 		"build": "node esbuild.config.js",
 		"watch": "node esbuild.config.js --watch"
 	},
