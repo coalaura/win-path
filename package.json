@@ -1,8 +1,8 @@
 {
 	"name": "win-path",
-	"displayName": "Windows Path",
-	"description": "Escape windows path backslashes automatically on paste.",
-	"version": "1.0.2",
+	"displayName": "Certain Proprietary OS With Rectangular Glass Panes Path Escaper",
+	"description": "Escape a certain proprietary os with rectangular glass panes path backslashes automatically on paste.",
+	"version": "1.0.3",
 	"author": "coalaura",
 	"publisher": "coalaura",
 	"icon": "logo.png",
@@ -35,7 +35,7 @@
 	"main": "./dist/extension.js",
 	"contributes": {
 		"configuration": {
-			"title": "Windows Path",
+			"title": "CPOWRGP Path",
 			"properties": {
 				"win-path.quotesOnly": {
 					"type": "boolean",
